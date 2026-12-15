@@ -1,0 +1,6 @@
+Create a file named exactly .env (with the dot, no .txt) next to package.json
+and put these two lines in it. Copy the real values from Supabase,
+Project Settings, API (Project URL and anon public key).
+
+VITE_SUPABASE_URL=https://iyehduebukllwnmgtltk.supabase.co
+VITE_SUPABASE_ANON_KEY=paste-your-anon-key-here

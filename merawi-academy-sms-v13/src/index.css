@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  input, select, textarea { background-color: rgb(var(--surface)); }
+}
+
+/* Theme colours. Dark values apply on screen only, so printed report cards stay light. */
+:root {
+  --surface: 255 255 255;
+  --slate-50: 248 250 252;
+  --slate-100: 241 245 249;
+  --slate-200: 226 232 240;
+  --slate-300: 203 213 225;
+  --slate-400: 148 163 184;
+  --slate-500: 100 116 139;
+  --slate-600: 71 85 105;
+  --slate-700: 51 65 85;
+  --slate-800: 30 41 59;
+  --slate-900: 15 23 42;
+  --teal-50: 240 253 250;
+  --teal-100: 204 251 241;
+  --teal-200: 153 246 228;
+  --teal-700: 15 118 110;
+  --teal-800: 17 94 89;
+  --cyan-50: 236 254 255;
+  --cyan-100: 207 250 254;
+  --cyan-200: 165 243 252;
+  --cyan-700: 14 116 144;
+  --cyan-800: 21 94 117;
+  --sky-50: 240 249 255;
+  --sky-100: 224 242 254;
+  --sky-200: 186 230 253;
+  --sky-700: 3 105 161;
+  --sky-800: 7 89 133;
+  --emerald-50: 236 253 245;
+  --emerald-100: 209 250 229;
+  --emerald-200: 167 243 208;
+  --emerald-700: 4 120 87;
+  --emerald-800: 6 95 70;
+  --amber-50: 255 251 235;
+  --amber-100: 254 243 199;
+  --amber-200: 253 230 138;
+  --amber-700: 180 83 9;
+  --amber-800: 146 64 14;
+  --rose-50: 255 241 242;
+  --rose-100: 255 228 230;
+  --rose-200: 254 205 211;
+  --rose-700: 190 18 60;
+  --rose-800: 159 18 57;
+  color-scheme: light;
+}
+@media screen {
+  :root.dark {
+    --surface: 30 41 59;
+    --slate-50: 15 23 42;
+    --slate-100: 44 56 76;
+    --slate-200: 51 65 85;
+    --slate-300: 71 85 105;
+    --slate-400: 128 144 166;
+    --slate-500: 148 163 184;
+    --slate-600: 186 199 214;
+    --slate-700: 203 213 225;
+    --slate-800: 226 232 240;
+    --slate-900: 241 245 249;
+    --teal-50: 4 47 46;
+    --teal-100: 19 78 74;
+    --teal-200: 17 94 89;
+    --teal-700: 94 234 212;
+    --teal-800: 153 246 228;
+    --cyan-50: 8 51 68;
+    --cyan-100: 22 78 99;
+    --cyan-200: 21 94 117;
+    --cyan-700: 103 232 249;
+    --cyan-800: 165 243 252;
+    --sky-50: 8 47 73;
+    --sky-100: 12 74 110;
+    --sky-200: 7 89 133;
+    --sky-700: 125 211 252;
+    --sky-800: 186 230 253;
+    --emerald-50: 2 44 34;
+    --emerald-100: 6 78 59;
+    --emerald-200: 6 95 70;
+    --emerald-700: 110 231 183;
+    --emerald-800: 167 243 208;
+    --amber-50: 69 26 3;
+    --amber-100: 120 53 15;
+    --amber-200: 146 64 14;
+    --amber-700: 252 211 77;
+    --amber-800: 253 230 138;
+    --rose-50: 76 5 25;
+    --rose-100: 136 19 55;
+    --rose-200: 159 18 57;
+    --rose-700: 253 164 175;
+    --rose-800: 254 205 211;
+    color-scheme: dark;
+  }
+}
+body { background-color: rgb(var(--slate-50)); color: rgb(var(--slate-900)); }
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}

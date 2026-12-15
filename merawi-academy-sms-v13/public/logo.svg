@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" width="420" height="110" role="img" aria-label="MER&#39;AWI ACADEMY Logo">
+  <defs>
+    <linearGradient id="merawiGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="merawiNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+  </defs>
+
+  
+  <g transform="translate(15, 12)">
+    
+    <path d="M43 4 L78 17 V46 C78 68 62 82 43 88 C24 82 8 68 8 46 V17 Z" fill="url(#merawiNavy)" stroke="url(#merawiGold)" stroke-width="3" />
+
+    
+    <polygon points="43,23 64,32 43,41 22,32" fill="#F8FAFC" />
+    
+    <path d="M29 37 V46 C29 50 35 53 43 53 C51 53 57 50 57 46 V37" fill="none" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round" />
+    
+    <line x1="63" y1="33" x2="63" y2="48" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="63" cy="50" r="3" fill="#FBBF24" />
+
+    
+    <path d="M25 65 Q34 61 43 66 Q52 61 61 65" fill="none" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  
+  <g transform="translate(115, 42)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="1.2" fill="#0F172A">
+      MER'AWI ACADEMY
+    </text>
+    <line x1="0" y1="11" x2="275" y2="11" stroke="#E2E8F0" stroke-width="1.5" />
+    <line x1="0" y1="11" x2="72" y2="11" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" />
+    <text x="0" y="29" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#475569">
+      KNOWLEDGE • DISCIPLINE • EXCELLENCE
+    </text>
+  </g>
+</svg>
