@@ -48,8 +48,13 @@ export default function Login({ noAccess, onSignOut, onBack, email: signedInAs, 
       }
     } else {
       const { error } = await supabase.auth.signInWithPassword({ email: id, password });
-      if (error) setMsg(error.message.toLowerCase().includes('confirm') ? 'This email is not confirmed yet. Confirm it first, or ask the developer to confirm it in Supabase.' : 'Incorrect phone number/email or password.');
-      else finishRecovery(); // a left-over reset-link flag must never hide the dashboard
+      if (error) {
+        const m = error.message.toLowerCase();
+        const tried = email.includes('@') ? '' : ` (signing in as phone ${id.split('@')[0]})`;
+        if (m.includes('confirm')) setMsg('This email is not confirmed yet. Confirm it first, or ask the developer to confirm it in Supabase.');
+        else if (m.includes('invalid login credentials')) setMsg(`Incorrect phone number/email or password${tried}. Use the eye icon to check what you typed.`);
+        else setMsg(`Could not sign in: ${error.message}${tried}`); // show the real reason, not a guess
+      } else finishRecovery(); // a left-over reset-link flag must never hide the dashboard
     }
     setBusy(false);
   }
